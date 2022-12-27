@@ -1,0 +1,26 @@
+import matplotlib.pyplot as plt
+import numpy as np
+u,v,m = np.loadtxt('output.txt',unpack=True,skiprows = 1)
+surf_u, surf_v = np.loadtxt("surf_output.txt",unpack=True)
+
+
+zeros = np.zeros(500)
+z = np.arange(-1,-501,-1)
+plt.subplot(1,3,1)
+plt.plot(u,z)
+plt.xlabel("u velocity")
+plt.ylabel("Depth")
+plt.subplot(1,3,2)
+plt.plot(v,z)
+plt.xlabel("v velocity")
+plt.ylabel("Depth")
+plt.subplot(1,3,3)
+plt.plot(m,z)
+plt.xlabel("velocity")
+plt.ylabel("Depth")
+plt.tight_layout()
+plt.show()
+plt.plot(u,v)
+plt.quiver(zeros,zeros,u,v)
+plt.grid()
+plt.show()
