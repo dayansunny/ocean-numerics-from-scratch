@@ -1,0 +1,13 @@
+# build and run products
+*/model
+*/output/
+*.mod
+*.o
+__pycache__/
+*.pyc
+
+# data that is not ours to redistribute; see 11_sea_level_trend/README.md
+11_sea_level_trend/data/*
+!11_sea_level_trend/data/synthetic_gmsl.txt
+
+.DS_Store
